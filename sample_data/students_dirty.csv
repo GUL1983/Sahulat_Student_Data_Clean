@@ -1,0 +1,343 @@
+Student ID, Student Name ,Email Address,Age,Mobile No,Class,Section,Gender,Marks,Attendance %,Admission Date,City
+STU1000,Komal Butt,  KOMAL.BUTT0@YAHOO.COM  ,14,0335449672,12,a,Female,80,88,"May 18, 2022",bahawalpur
+STU1001,hassan siddiqui,-,17,0304462512,Class 11,C,m,62,88%,2025/01/02,Multan
+STU1002,LAIBA JAVED,laiba.javed2school.edu.pk,18,,Class 11,B,Female,seventy,82,2030-01-01,Peshawar
+STU1003,Sana Tariq,sana.tariq3gmail.com,19,N/A,9,A,m,37,78,01/07/2022,Multan
+STU1004,  Laiba   Zafar  ,laiba.zafar4school.edu.pk,15,0344868865,9,B,f,52,74%,2030-01-01,QUETTA
+STU1005,OMAR QURESHI,omar.qureshi5@students.edu,17,0326-628775,11,a,Male,77%,75,2022/01/28,HYDERABAD
+STU1006,Hina Raza,hina.raza6@gmail.com,13,0318-350736,9,B,Male,45.5,74 %,2023-09-27,n/a
+STU1007,Yasir Zafar,yasir.zafar7@yahoo.com,16,0348315152,11,a,Male,73,81,2023/10/09,ISLAMABAD
+STU1008,Iqra Rashid,iqra.rashid8@school.edu.pk,teen,-,11,A,Male,75,84,2025-01-28,Gujranwala
+STU1009,areeba malik,areeba.malik9@@school.edu.pk,14,0309686168,Class 9,A,m,57,,,Gujranwala
+STU1010,Maryam Butt,maryam.butt10@school.edu.pk,14,,12,C,Male,48,97 %,2030-01-01, Sialkot 
+STU1011,  Sana   Khan  ,sana.khan11@school.edu.pk,15,0304057609,8,a,m,61,74,30/09/2022,Islamabad
+STU1012,Komal Chaudhry,komal.chaudhry12@yahoo.com,18,,9,B,f,88,100,2024-08-01,Rawalpindi
+STU1013,Maryam Siddiqui,maryam.siddiqui13@students.edu,teen,0316-984097,11,c,m,50,83,2025-04-26,Rawalpindi
+STU1014,LAIBA AHMED,laiba.ahmed14@gmail.com,17,0339-328398,Class 12,A,Female,77.5,62,2022-06-22,Multan
+STU1015,  Iqra   Butt  ,iqra.butt15@gmail.com,17,0308-230894,8,A,MALE,38,83,11/08/2023,Faisalabad
+STU1016,WAQAR BUTT,none,,0338278887,11,c,f,55,n/a,-,Lahore
+STU1017,adnan baig,adnan.baig17@gmail.com,17 years,0301 912337,grade 11,A,Female,64,69%,2023-07-21,sialkot
+STU1018,  Zainab   Iqbal  ,zainab.iqbal18@school.edu.pk,16,0305461852,11,C,Male,64,-,13/06/2022,LAHORE
+STU1019,noor abbasi,noor.abbasi19@students.edu,16,,9, C ,Female,70,99,02/05/2023,QUETTA
+STU1020,HAMZA ABBASI,N/A,19,0326 338961,grade 12,N/A,MALE,65,84,2024-01-23,Peshawar
+STU1021,Yasir Tariq,yasir.tariq21@yahoo.com,15,+92 318 857648,XII,A,Female,83,75,2023-11-10,Peshawar
+STU1022,Zainab Chaudhry,zainab.chaudhry22@yahoo.com,18 years,-,8,,MALE,94,100%,04/10/2023,Faisalabad
+STU1023,danish rashid,danish.rashid23@students.edu,18,0324083969,11,B,Male,83,66,01/08/2024,lahore
+STU1024,Imran Zafar,imran.zafar24@yahoo.com,14,,8,C,Female,59,89,2024-05-23,Rawalpindi
+STU1025,Komal Qureshi,komal.qureshi25@school.edu.pk,16,0302681656,12,N/A,MALE,84,99,2021-09-19,LAHORE
+STU1026,Amna Tariq,-,14.5,0323310220,11,C,Male,51,83%,N/A,
+STU1027,  Kashif   Shah  ,kashif.shah27@gmail.com,13,N/A,11,A,,56,n/a,2023-11-21,Rawalpindi
+STU1028,  Zainab   Baig  ,zainab.baig28@gmail.com,14,0314897272,10,A,Male,89,95,,Karachi
+STU1029,KOMAL SHEIKH,komal.sheikh29@yahoo.com,?,0328-733879,10,b,Female,92%,97,2021-09-16,Karachi
+STU1030,Rabia Butt,rabia.butt30students.edu,18,0337-060257,Class 12,B,Female,55,66,2022-06-27,Bahawalpur
+STU1031,Faisal Iqbal,faisal.iqbal31@@gmail.com,16,0336-475741,12,A,m,49,89,2025-01-20,
+STU1032,BILAL MALIK,bilal.malik32@@students.edu,-,0319 836013,XII,N/A,-,75,94,"October 11, 2021",Faisalabad
+STU1033,waqar siddiqui,waqar.siddiqui33@school.edu.pk,18,+92 318 952806,9,B,f,150,83,2030-01-01,n/a
+STU1034,Iqra Farooq,iqra.farooq34@@yahoo.com,14,0306 865054,grade 8,C,-,75,74,13/04/2024,N/A
+STU1035,  Yasir   Rashid  ,yasir.rashid35@school.edu.pk,teen,+92 309 109665,10,b,Male,87,74,2024/08/02,islamabad
+STU1036,Adnan Khan,adnan.khan36@students.edu,15,0335157125,VIII,B,Female,76,62,-, Sialkot 
+STU1037,LAIBA JAVED,laiba.javed37@gmail.com,,0309531783,11,B,Female,98,90,not a date,karachi
+STU1038,Anum Rashid,anum.rashid38@school.edu.pk,15,-,12,b,Male,76,92,not a date,gujranwala
+STU1039,komal qureshi,komal.qureshi39@students.edu,18,0339398978,10,a,N/A,999,95,05/12/2022,ISLAMABAD
+STU1040,Omar Iqbal,omar.iqbal40@school.edu.pk,19,0305 527460,Class 8, A ,Female,55,76,2023-12-31,Sialkot
+STU1041,Faisal Malik,faisal.malik41@gmail.com,19,0305-200333,grade 10,A,Female,-,68,,Faisalabad
+STU1042,ayesha tariq,ayesha.tariq42@students.edu,16,0345073250,8,c,Boy,80,N/A,08/04/2022,Karachi
+STU1043,YASIR HUSSAIN,yasir.hussain43@yahoo.com,16,n/a,9,b,,50,101,2024-11-18,Bahawalpur
+STU1044,bilal hussain,bilal.hussain44@school.edu.pk,19 years,0303711713,11,A,Male,64,92%,16/01/2023,GUJRANWALA
+STU1045,Bilal Baig,bilal.baig45@students.edu,17,0323407846,n/a,B,Male,54,92,2025-03-22, Bahawalpur 
+STU1046,ZAINAB QURESHI,zainab.qureshi46@students.edu,18,0318313206,11,C,-,84,86%,03/11/2022,Gujranwala
+STU1047,HAMZA QURESHI,-,17,0316468315,8,C,Female,45%,84,2022-07-26,Lahore
+STU1048,noor sheikh,noor.sheikh48@gmail.com,19,0332766256,XII,-,Girl,999,98,2022-02-14,Peshawar
+STU1049,  Anum   Nawaz  ,,17,0329792899,9,A,MALE,87,63,23/06/2022,QUETTA
+STU1050,Adnan Ahmed,N/A,18,not available,grade 9,A,Female,94.5,84%,2022-06-03,bahawalpur
+STU1051,Bilal Javed,-,15,+92 304 371289,11,a,f,A+,89,14/06/2022,Lahore
+STU1052,  Omar   Nawaz  ,omar.nawaz52@students.edu,15,,10,a,m,59%,67,2022-04-21,Hyderabad
+STU1053,Fatima Tariq,fatima.tariq53@students.edu,18,0313747729,9,A,FEMALE,86,71 %,2022-05-01,MULTAN
+STU1054,Talha Chaudhry,,16,+92 318 392892,9,B,FEMALE,45,94,2030-01-01,Karachi
+STU1055,Laiba Siddiqui,,18,+92 311 762091,8,c,Male,seventy,67%,N/A,Lahore
+STU1056,Sara Chaudhry,,18,0304898926,12,C,Female,59,92,2024-03-16,-
+STU1057,Talha Farooq,talha.farooq57@students.edu,19,,Class 8,C,Female,82,n/a,2023-01-19,Sialkot
+STU1058,Noor Javed,noor.javed58@gmail.com,13,0323096026,9, C ,Male,81,N/A,"December 13, 2023",Peshawar
+STU1059,maryam farooq,-,14,0332232915,IX,A,Male,73,69,10/01/2022, Hyderabad 
+STU1060,Danish Nawaz,danish.nawaz60@yahoo.com,18,0334615751,8,c,Male,-5,75,2023-07-28, Quetta 
+STU1061,hassan khan,hassan.khan61@gmail.com,13.5,0345-043664,11,B,,57.5,101,2023-04-10,Karachi
+STU1062,Fatima Javed,,15,12345,8,A,Male,75,98%,2023-11-08,Islamabad
+STU1063,  Sara   Shah  ,sara.shah63@yahoo.com,teen,0311289631,XI,c,m,83,85,22/07/2024,karachi
+STU1064,areeba butt,areeba.butt64@yahoo.com,17,0304764105,9,C,FEMALE,110,81%,2025/04/17, Quetta 
+STU1065,Adnan Baig,adnan.baig65@students.edu,15,0341 856668,8,,m,97,65 %,2024-04-09,Sialkot
+STU1066,NOOR ZAFAR,noor.zafar66@gmail.com,17,0334-045776,12,n/a,,44,,2025/03/12,Lahore
+STU1067,WAQAR AHMED,waqar.ahmed67@yahoo.com,19,+92 327 366895,12,c,MALE,39%,96,02/09/2024,RAWALPINDI
+STU1068,Laiba Malik,laiba.malik68@school.edu.pk,0,0322400575,8,a,f,67,67,22/09/2024,gujranwala
+STU1069,  Imran   Rashid  ,imran.rashid69@school.edu.pk,16,0338784251,8,B,Female,n/a,-,2023-03-15,Islamabad
+STU1070,Waqar Tariq,waqar.tariq70@gmail.com,14,0311802255,grade 10,c,FEMALE,85,63,2022-11-03,Multan
+STU1071,ALI TARIQ,ali.tariq71@students.edu,19,+92 301 226181,10,B,Male,81,75,"November 16, 2022",Karachi
+STU1072,Zainab Siddiqui,zainab.siddiqui72@gmail.com,17,0335 508204,,C,Female,61,N/A,2022-08-12,Bahawalpur
+STU1073,  Fatima   Khan  ,fatima.khan73@school.edu.pk,n/a,N/A,Class 8,B,Male,58,78,2022-12-04,
+STU1074,Waqar Baig,waqar.baig74@yahoo.com,13,N/A,Class 9,C,Female,80,-10,not a date,Quetta
+STU1075,Imran Iqbal,imran.iqbal75@gmail.com,200,0336355070,8,b,FEMALE,89,120,2023-01-31,Hyderabad
+STU1076,Sara Siddiqui,sara.siddiqui76@students.edu,13,0328120612,11,A,Female,94,84,2023-01-21,KARACHI
+STU1077,Bilal Ahmed,bilal.ahmed77@students.edu,0,0347 266713,11, A ,Male,?,67,not a date,karachi
+STU1078,  Mehwish   Chaudhry  ,mehwish.chaudhry78@gmail.com,13,0301045073,8, C ,m,48,,n/a,Gujranwala
+STU1079,Usman Iqbal,n/a,19,0321 257932,Class 11,B,Male,90,92,2023/07/21,Bahawalpur
+STU1080,Adnan Hussain,adnan.hussain80@students.edu,,0308469966,8,C,MALE,95,69,n/a, Karachi 
+STU1081,MARYAM BUTT,maryam.butt81@gmail.com,14,0312348199,X,A,m,83,62,27/09/2024,Quetta
+STU1082,Ali Abbasi,ali.abbasi82@school.edu.pk,n/a,0328027867,10,B,m,150,88,"June 29, 2024",Karachi
+STU1083,zainab zafar,zainab.zafar83@yahoo.com,17,0327 233007,11,C,f,67,77 %,2024/06/12,lahore
+STU1084,Areeba Khan,areeba.khan84@yahoo.com,17,+92 332 277164,8,b,Female,40,87,2022-02-02,Gujranwala
+STU1085,areeba chaudhry,areeba.chaudhry85@gmail.com,13,0322580822,9,n/a,m,77,97%,2022/04/06,Bahawalpur
+STU1086,  Kashif   Javed  ,,abc,0328-307250,12,B,,92,84,02/09/2024,
+STU1087,Imran Iqbal,imran.iqbal87@yahoo.com,,0316-648727,10,A,Male,58,,2021-10-19,-
+STU1088,MEHWISH FAROOQ,n/a,18,0308-771938,Class 9,A,Female,N/A,77,12/12/2022,multan
+STU1089,Kashif Ahmed,kashif.ahmed89@students.edu,16,0348 670551,11,a,Male,66.5,62,2022-07-16,Multan
+STU1090,Ahmed Siddiqui,ahmed.siddiqui90@school.edu.pk,17,,10, A ,,75,85,2021/10/03,Rawalpindi
+STU1091,Maryam Nawaz,maryam.nawaz91@school.edu.pk,13,,8,A,FEMALE,77,-10,not a date,Lahore
+STU1092,Adnan Siddiqui,adnan.siddiqui92@gmail.com,16,0331693394,grade 9,C,Boy,78,97,2023-07-21,
+STU1093,Ali Iqbal,ali.iqbal93@gmail.com,18,0302 571323,Class 9,B,Male,88,81,2025-01-23,LAHORE
+STU1094,RABIA MALIK,  RABIA.MALIK94@GMAIL.COM  ,N/A,+92 325 752442,VIII, C ,Male,45,99,2024-09-09,Bahawalpur
+STU1095,  Fatima   Siddiqui  ,n/a,14.5,0309-623841,11,C,Female,59,N/A,"October 12, 2024",Multan
+STU1096,AYESHA HUSSAIN,ayesha.hussain96@gmail.com,15,0302775526,N/A,B,Female,,67,N/A,
+STU1097,Kashif Iqbal,kashif.iqbal97@school.edu.pk,18,n/a,8,B,Male,95,80,not a date,
+STU1098,Fatima Abbasi,fatima.abbasi98@school.edu.pk,,+92 327 760617,Class 9,C,Female,90,100,2025-02-13,Sialkot
+STU1099,Ahmed Siddiqui,n/a,18,,9,B,FEMALE,93,97,2022/03/16,QUETTA
+STU1100,Omar Rashid,,-,0321678921,9,C,Male,59,88%,not a date,Multan
+STU1101,Shahid Khan,shahid.khan101school.edu.pk,18,N/A,10,B,Female,54,N/A,2022-03-12,Faisalabad
+STU1102,  Noor   Zafar  ,noor.zafar102students.edu,n/a,0308322515,9,c,MALE,64,-10,2022-06-25, Islamabad 
+STU1103,AMNA ABBASI,amna.abbasi103@gmail.com,18,0322-616248,grade 11,B,Female,43,83,n/a,Rawalpindi
+STU1104,Komal Baig,komal.baig104@gmail.com,14,0347188728,10,C,,44,67,"February 07, 2022",Gujranwala
+STU1105,Yasir Malik,yasir.malik105@students.edu,19,0345 321531,IX,A,,86,,2022-01-28,Islamabad
+STU1106,Noor Baig,noor.baig106@yahoo.com,14,0326-261825,8,B,Male,78,92,"July 07, 2024",islamabad
+STU1107,AREEBA KHAN,areeba.khan107@yahoo.com,14,,Class 8,C,Female,69,,2023-08-24,Karachi
+STU1108,Usman Shah,usman.shah108@students.edu,14,0302657224,9,A,Male,36,72,not a date,LAHORE
+STU1109,Ahmed Tariq,ahmed.tariq109@yahoo.com,13,0345492135,10,B,,46,,"September 02, 2024",Peshawar
+STU1110,WAQAR RAZA,waqar.raza110@students.edu,17,0349940885,Class 10,A,FEMALE,58,97,2022-04-16,Quetta
+STU1111,Yasir Javed,yasir.javed111@school.edu.pk,17,0304 561961,9,A,Boy,41,93,2024-09-05,Islamabad
+STU1112,Areeba Khan,areeba.khan112@gmail.com,15,,12,c,FEMALE,58,71,not a date,Islamabad
+STU1113,HAMZA IQBAL,hamza.iqbal113@gmail.com,19,0301188192,Class 11,b,FEMALE,84,81%,2024-11-21,Bahawalpur
+STU1114,Areeba Tariq,areeba.tariq114@students.edu,13,0319469848,-,C,MALE,150,99,2024-10-07,Gujranwala
+STU1115,rabia shah,rabia.shah115@@school.edu.pk,18,0311801984,11,a,Male,47,-,"April 09, 2024",Karachi
+STU1116,Danish Butt,danish.butt116@yahoo.com,15,0333428431,10,C,f,63,99,14/04/2025,Bahawalpur
+STU1117,Hina Raza,,14,0341138066,11,c,FEMALE,62,72,2024/12/02,Karachi
+STU1118,  Imran   Raza  ,imran.raza118@gmail.com,19,0336-012766,12, A ,Female,,95 %,2022-02-09,Karachi
+STU1119,KASHIF KHAN,kashif.khan119@students.edu,14,0336 209022,grade 8, B ,Female,999,101,2024/02/23,bahawalpur
+STU1120,Komal Javed,komal.javed120@gmail.com,19,0345390190,10,,Female,83%,99,"October 06, 2024",HYDERABAD
+STU1121,maryam zafar,-,16,0332680300,9,A,Male,81%,86,2023-06-15,Faisalabad
+STU1122,Hassan Malik,hassan.malik122@students.edu,13,n/a,9, A ,m,n/a,65 %,"March 13, 2022",quetta
+STU1123,Laiba Ahmed,laiba.ahmed123@yahoo.com,16,0306307847,grade 9,A,Male,44,,2021-11-09,gujranwala
+STU1124,  Yasir   Ahmed  ,yasir.ahmed124yahoo.com,14,0335 601449,9,c,m,76,89,2024-10-31,LAHORE
+STU1125,Imran Zafar,,19,0323-445262,grade 12,B,Female,-,69,-,Rawalpindi
+STU1126,shahid raza,shahid.raza126@gmail.com,19,0339644210,11,b,Male,?,68,-,GUJRANWALA
+STU1127,Zainab Khan,zainab.khan127@gmail.com,18,0315894855,11,b,-,97%,64,2024/08/26,n/a
+STU1128,Sara Chaudhry,sara.chaudhry128@gmail.com,,0323491383,8,A,Boy,96,88%,"April 30, 2025",ISLAMABAD
+STU1129,AYESHA FAROOQ,,15,,10,a,Female,61,76,2022-08-08,Karachi
+STU1130,AREEBA RAZA,areeba.raza130@gmail.com,17,0319943663,Class 9,C,FEMALE,44%,86,2022-07-14, Quetta 
+STU1131,Omar Baig,omar.baig131@school.edu.pk,18,0303504348,10, A ,Female,-5,88,2025-01-15,MULTAN
+STU1132,SARA QURESHI,sara.qureshi132@students.edu,16,,11,A,MALE,53,-10,2023/09/22,BAHAWALPUR
+STU1133,faisal baig,N/A,17 years,+92 341 157222,11,A,Female,42,96%,2023-09-27,n/a
+STU1134,zainab nawaz,zainab.nawaz134@students.edu,17,12345,8,a,Male,42,98,2024-12-30,Faisalabad
+STU1135,Mehwish Hussain,mehwish.hussain135@school.edu.pk,17,0342-058794,Class 8,,Female,85,68,01/10/2022,faisalabad
+STU1136,OMAR HUSSAIN,-,19,-,Class 12,B,Female,-5,69%,2024-11-21,Faisalabad
+STU1137,Bilal Javed,bilal.javed137@yahoo.com,16,,9,A,Female,85,100%,2024-12-07,Gujranwala
+STU1138,Faisal Butt,  FAISAL.BUTT138@GMAIL.COM  ,16,,11,C,Male,87,82,2023/11/11,
+STU1139,Faisal Raza,faisal.raza139@gmail.com,13,,grade 12,B,Male,68%,90,2023-05-29,Quetta
+STU1140,Imran Javed,imran.javed140@yahoo.com,17,0303554626,Class 9,B,Male,98,77,-,Rawalpindi
+STU1141,  Ali   Rashid  ,ali.rashid141school.edu.pk,19,,Class 11,C,Female,91,98,2024/01/26,Hyderabad
+STU1142,anum rashid,,15,0318-407534,grade 8,C,Girl,43,87%,2021/12/22,Rawalpindi
+STU1143,  Sana   Malik  ,-,13,0306-937816,VIII,b,Girl,83,75,2022-08-20,karachi
+STU1144,KASHIF ABBASI,kashif.abbasi144@school.edu.pk,16,0317-773518,9,C,n/a,79,86,2024-09-10,Multan
+STU1145,Ali Zafar,ali.zafar145@gmail.com,16,0319 564430,9,B,f,35,62,2024/07/18,karachi
+STU1146,Yasir Chaudhry,none,13,+92 339 181799,11,n/a,FEMALE,64,78,2024-05-15,Sialkot
+STU1147,Noor Rashid,noor.rashid147@students.edu,17,not available,8,a,Female,88,74,2024/07/05,Sialkot
+STU1148,hamza khan,hamza.khan148@gmail.com,13,0326149735,10,b,,999,89,"October 03, 2024",
+STU1149,Maryam Qureshi,,14,0319118062,,b,m,80,100,,Rawalpindi
+STU1150,DANISH ZAFAR,-,15,0345-457041,11, A ,Female,N/A,84,2022-07-19,GUJRANWALA
+STU1151,KASHIF MALIK,kashif.malik151@school.edu.pk,18,0314693032,8,B,Female,67,95,not a date,SIALKOT
+STU1152,noor farooq,noor.farooq152@yahoo.com,17,n/a,8,n/a,Female,A+,95,"December 08, 2021",HYDERABAD
+STU1153,Yasir Ahmed,yasir.ahmed153@yahoo.com,,0341112648,8,,Female,n/a,97 %,2022-05-20,Peshawar
+STU1154,Adnan Khan,,15,0303 534463,8,C,Male,77,71 %,2024-07-10,n/a
+STU1155,Anum Siddiqui,anum.siddiqui155@gmail.com,200,0318 639903,11, B ,m,,84,,ISLAMABAD
+STU1156,Kashif Nawaz,,150,0324010939,11,C,MALE,62,76,"July 29, 2022",QUETTA
+STU1157,DANISH FAROOQ,danish.farooq157@gmail.com,14,0318-739593,Class 9,N/A,Male,44%,,23/12/2022,bahawalpur
+STU1158,noor malik,noor.malik158@students.edu,n/a,0316842600,grade 12,C,,86,78,2023-01-31,n/a
+STU1159,SHAHID SIDDIQUI,,,0326318889,grade 11,a,Female,85,93,"May 25, 2022",n/a
+STU1160,AHMED IQBAL,,14,0344 471356,8,A,Female,37,85,,GUJRANWALA
+STU1161,Iqra Butt,  IQRA.BUTT161@SCHOOL.EDU.PK  ,17,0316-250833,8,A,Female,63,76,30/12/2022,Lahore
+STU1162,Komal Malik,komal.malik162@students.edu,18,+92 314 027003,10,a,MALE,58,86,not a date,Hyderabad
+STU1163,Rabia Raza,rabia.raza163@yahoo.com,13,0333678036,IX,A,n/a,-,100,2024/02/26,
+STU1164,Ayesha Hussain,ayesha.hussain164@gmail.com,14 years,,12,,Male,82,77,"June 04, 2023",Rawalpindi
+,Sara Iqbal,sara.iqbal165yahoo.com,18,0336308479,11, C ,Female,,101,07/11/2024,n/a
+STU1166,Anum Ahmed,anum.ahmed166@@yahoo.com,N/A,not available,12,A,Boy,-5,74,2022/04/21,Rawalpindi
+STU1167,FATIMA BUTT,fatima.butt167yahoo.com,17,0316451269,10,,,81,74,2021-11-22,SIALKOT
+STU1168,Hassan Farooq,,17,0322912680,9,b,m,82,,2021-09-26,KARACHI
+STU1169,Sana Abbasi,sana.abbasi169@@students.edu,n/a,0326692008,Class 9,C,Male,65.5,84,2024-04-05,Bahawalpur
+STU1170,SARA SHEIKH,sara.sheikh170@students.edu,18,0318-339114,12,B,Female,47,-,2024-05-21, Hyderabad 
+STU1171,danish siddiqui,danish.siddiqui171@gmail.com,18,n/a,Class 8,B,Female,n/a,70%,2021-09-13,Peshawar
+STU1172,Usman Qureshi,usman.qureshi172@students.edu,19,0333906718,10,A,Male,53,76,,LAHORE
+STU1173,hina farooq,hina.farooq173@students.edu,18,0316 702772,12,C,,64,n/a,17/02/2025,lahore
+STU1174,talha nawaz,,19 years,+92 312 617060,N/A,B,m,,66,not a date,Faisalabad
+STU1175,imran sheikh,imran.sheikh175@students.edu,19.5,not available,10,A,Male,79,62,2022-05-29,LAHORE
+STU1176,Sara Qureshi,sara.qureshi176@gmail.com,18,N/A,10,N/A,f,49,79 %,2024-07-28,Sialkot
+STU1177,IMRAN CHAUDHRY,,n/a,0344549197,XII,C,f,-,94,12/01/2024,Faisalabad
+##,Talha Javed,n/a,14,0312711101,9, A ,Boy,52,76,19/08/2024,ISLAMABAD
+STU1179,  Zainab   Farooq  ,,15,0308-251375,XI,b,f,74,86,not a date,SIALKOT
+STU1180,Adnan Qureshi,adnan.qureshi180@yahoo.com,-4,0336161306,9,a,FEMALE,999,ninety,2021-10-04,Sialkot
+STU1181,Kashif Iqbal,kashif.iqbal181@school.edu.pk,17,0349528546,10,C,Female,46,97,2023-07-10, Bahawalpur 
+STU1182,omar sheikh,omar.sheikh182@students.edu,14,+92 311 778203,Class 10,c,m,68,,not a date, Multan 
+STU1183,USMAN AHMED,usman.ahmed183@yahoo.com,17,0344 321328,XI,B,Boy,38.5,120,2023-05-02,Multan
+STU1184,SANA HUSSAIN,sana.hussain184@gmail.com,14,+92 338 728335,11, C ,Female,42,-,2021-09-04,Rawalpindi
+STU1185,Waqar Rashid,waqar.rashid185@yahoo.com,14,0303132686,9,A,Male,98,73,11/04/2022, Islamabad 
+STU1186,OMAR AHMED,omar.ahmed186@yahoo.com,13,+92 304 709577,grade 8,B,Female,87,83,2022-05-12,BAHAWALPUR
+STU1187,Fatima Tariq,  FATIMA.TARIQ187@SCHOOL.EDU.PK  ,13,N/A,10,C,Female,35,99,2022-02-04, Hyderabad 
+STU1188,Hamza Chaudhry,hamza.chaudhry188@school.edu.pk,17,n/a,Class 11,b,Male,42,99,2024-09-14,multan
+STU1189,TALHA ZAFAR,N/A,17.5,0337 706866,9, C ,Male,,68,09/01/2023,Karachi
+STU1190,Mehwish Baig,mehwish.baig190@students.edu,14,0334108603,Class 8,A,MALE,n/a,72%,2022-03-30,Peshawar
+STU1191,ZAINAB QURESHI,,150,-,8,b,Female,66,70,-,Multan
+STU1192,Zainab Siddiqui,zainab.siddiqui192@yahoo.com,n/a,+92 313 258106,9,c,Male,A+,97%,N/A,N/A
+STU1193,Maryam Sheikh,n/a,15,0304435999,X,C,Female,87,64,2023-08-18,Lahore
+STU1194,rabia shah,rabia.shah194@school.edu.pk,17,12345,N/A,c,f,54,93,2024/11/19,Lahore
+STU1195,Waqar Ahmed,waqar.ahmed195@yahoo.com,14,0333192736,Class 8,a,,75,68%,2022-05-31,Peshawar
+STU1196,Ayesha Sheikh,ayesha.sheikh196@yahoo.com,19,0346-275841,grade 12,c,MALE,-,66%,2021-11-10,karachi
+STU1197,maryam hussain,maryam.hussain197@yahoo.com,n/a,0304625501,Class 10,C,m,56,84,08/11/2024,islamabad
+STU1198,Shahid Qureshi,shahid.qureshi198@gmail.com,16,0335859798,12,A,Male,52,-,2022-10-22,Faisalabad
+STU1199,Maryam Ahmed,maryam.ahmed199yahoo.com,13,0319942625,Class 12,B,Male,78,95 %,n/a,Rawalpindi
+STU1200,Adnan Ahmed,n/a,17,n/a,,C,Female,68,92,2022-03-10, Rawalpindi 
+STU1201,Anum Baig,-,-,n/a,VIII,C,Female,58,94,2023-07-20,Peshawar
+STU1202,Komal Chaudhry,komal.chaudhry202@gmail.com,18,0314 327749,grade 9,C,Female,83,96,2024-02-04,Faisalabad
+STU1203,Hina Malik,hina.malik203@school.edu.pk,13 years,0337011310,8,A,Female,48,-10,24/08/2022,Islamabad
+STU1204,  Adnan   Tariq  ,adnan.tariq204@students.edu,16,0333613174,8,a,Female,59,79,2024/01/11,Rawalpindi
+STU1205,Faisal Abbasi,faisal.abbasi205@yahoo.com,15 years,0326225899,11,A,m,76,93,2023-06-12,FAISALABAD
+STU1206,Yasir Malik,,15,0303616892,12,A,Boy,50,81,2022-07-30,Karachi
+STU1207,amna tariq,amna.tariq207@yahoo.com,15,0348371180,grade 12,C,Female,41,87,2023-05-01,Multan
+STU1208,Imran Rashid,imran.rashid208@gmail.com,16,0344545047,11, C ,,91,69,2024-12-20,Hyderabad
+STU1209,  Maryam   Nawaz  ,n/a,14,N/A,Class 11,C,Female,79.5,75,2024-07-31,Bahawalpur
+STU1210,Hassan Qureshi,hassan.qureshi210@school.edu.pk,19,N/A,11,B,Male,78,97,n/a,karachi
+STU1211,Noor Butt,none,13,,8,B,Female,36%,90 %,"July 08, 2023", Sialkot 
+STU1212,Hassan Nawaz,hassan.nawaz212@school.edu.pk,18,0331-463799,9,A,Boy,77,94,2025-03-16,Gujranwala
+STU1213,Maryam Hussain,maryam.hussain213@school.edu.pk,17,0311811913,-,N/A,FEMALE,N/A,87,06/05/2024,Karachi
+STU1214,Komal Qureshi,komal.qureshi214gmail.com,13,0348-923515,12,A,Female,,86 %,,Karachi
+STU1215,Maryam Raza,,18,0313230466,grade 11,C,m,44,94,2022-02-19,Hyderabad
+STU1216,fatima abbasi,fatima.abbasi216school.edu.pk,15,12345,9,n/a,Male,49%,91,02/10/2024,LAHORE
+STU1217,SHAHID NAWAZ,shahid.nawaz217@students.edu,14,0332230639,11,B,Male,-5,67,21/11/2021,SIALKOT
+STU1218,FAISAL IQBAL,faisal.iqbal218@yahoo.com,15,0325 893993,9,B,Female,59,98%,2024-09-06,
+STU1219,Waqar Chaudhry,waqar.chaudhry219school.edu.pk,19,+92 325 867659,12,A,Male,37,63,2024-02-10,GUJRANWALA
+STU1220,  Danish   Butt  ,danish.butt220@gmail.com,15,0317305061,VIII,A,f,87,77%,"December 13, 2023",
+STU1221,Zainab Tariq,zainab.tariq221@yahoo.com,18,n/a,Class 8,A,N/A,42,89%,2025-02-19,Lahore
+STU1222,Adnan Chaudhry,adnan.chaudhry222@yahoo.com,17,12345,11,B,Male,70,71,not a date,-
+STU1223,adnan sheikh,adnan.sheikh223@@students.edu,18,0335722069,grade 12,B,m,43,120,28/03/2024,rawalpindi
+STU1224,ahmed iqbal,ahmed.iqbal224@students.edu,18,0344548793,10,A,Boy,92.5,86,"October 04, 2021",Gujranwala
+STU1225,ali hussain,ali.hussain225@school.edu.pk,13,+92 339 202259,10,A,Female,70,75,2024-02-11,Lahore
+STU1226,  Adnan   Raza  ,adnan.raza226@yahoo.com,16,0347172213,Class 8,A,Male,71,62,2021-10-31,Quetta
+STU1227,  Bilal   Rashid  ,bilal.rashid227@gmail.com,-4,-,Class 12,a,f,36,,2022-01-18,Multan
+STU1228,KOMAL CHAUDHRY,-,13.5,0331 695745,10,A,Female,96%,93%,-,islamabad
+STU1229,Areeba Khan,areeba.khan229@students.edu,16,0345 635750,12,C,Male,55.5,86,2022-03-26,Islamabad
+STU1230,DANISH ZAFAR,danish.zafar230@students.edu,17 years,+92 335 127348,VIII,c,f,68.5,94,15/04/2024,Islamabad
+STU1231,SANA ZAFAR,sana.zafar231@@school.edu.pk,16,0345772412,9,C,,seventy,70,2023-10-19,n/a
+STU1232,  Rabia   Rashid  ,,17,0317215306,grade 9, A ,f,38,69,"November 24, 2021",Hyderabad
+STU1233,AHMED QURESHI,ahmed.qureshi233@gmail.com,19,0337526394,Class 9,C,Girl,seventy,97,2024-09-24,Sialkot
+STU1234,Adnan Shah,adnan.shah234@school.edu.pk,18,0329488022,11,a,m,57,80,16/05/2024,Peshawar
+STU1235,  Talha   Butt  ,N/A,17,+92 301 510819,VIII,C,-,95,-10,31/03/2024,sialkot
+STU1236,Danish Rashid,danish.rashid236@yahoo.com,14,0348345305,grade 12,A,f,95,88,2022-03-20,Peshawar
+STU1237,Sana Baig,sana.baig237@gmail.com,13,0329766101,10,B,Female,52,68%,2024-08-08,N/A
+STU1238,Omar Javed,omar.javed238@gmail.com,15,0328387527,11,B,Male,N/A,,2023-10-21,Islamabad
+STU1239,anum chaudhry,anum.chaudhry239@students.edu,14,0304337293,8,n/a,Female,seventy,74,2021-09-01,gujranwala
+STU1240,Iqra Rashid,iqra.rashid240students.edu,15,0318962147,X,c,m,36,,30/09/2024,Karachi
+STU1241,maryam abbasi,maryam.abbasi241@students.edu,18,,grade 9,a,Female,N/A,92%,04/11/2024,Rawalpindi
+STU1242,Sara Nawaz,sara.nawaz242@students.edu,19,,12,A,Male,51,93,2025-02-17,Islamabad
+STU1243,  Komal   Khan  ,komal.khan243@students.edu,,0301 595192,12, C ,,-5,86%,2022-11-05,Gujranwala
+STU1244,BILAL NAWAZ,bilal.nawaz244@yahoo.com,15,+92 326 689715,11,A,m,80,69,"December 23, 2024",ISLAMABAD
+STU1245,usman raza,usman.raza245@gmail.com,15,0312 529400,11,a,f,87,78,2025/04/08,n/a
+STU1246,Ayesha Siddiqui,,,0349097058,8,C,f,,,"July 03, 2024",-
+STU1247,Ali Chaudhry,  ALI.CHAUDHRY247@SCHOOL.EDU.PK  ,16,0344634789,9, B ,MALE,70,120,not a date, Faisalabad 
+STU1248,Usman Zafar,usman.zafar248@@students.edu,14,0307-776387,N/A,A,Female,75,99,21/10/2023,Sialkot
+STU1249,DANISH MALIK,danish.malik249@yahoo.com,17,0308524070,9,A,Male,-,93%,10/11/2024,Karachi
+STU1250,  Ali   Baig  ,ali.baig250@students.edu,15,0346163264,8,N/A,Male,81,70,2023-05-26,Gujranwala
+STU1251,danish baig,danish.baig251@students.edu,17,not available,N/A,c,Male,93,69,not a date,GUJRANWALA
+STU1252,Iqra Siddiqui,iqra.siddiqui252@gmail.com,n/a,N/A,Class 9,C,Male,74,101,09/08/2022,PESHAWAR
+STU1253,Sara Rashid,sara.rashid253@gmail.com,16,0319-077645,Class 10, C ,Male,seventy,71%,not a date,Lahore
+STU1254,Waqar Iqbal,,18,0335259419,Class 12,c,Male,49,74,"February 02, 2025", Peshawar 
+STU1255,  Hamza   Sheikh  ,-,14,0324802286,Class 10,B,Male,83,77,29/12/2022,Sialkot
+STU1256,RABIA RASHID,,19,0318387790,11,B,Male,72,74,"July 07, 2023",Hyderabad
+STU1257,Rabia Javed,rabia.javed257@students.edu,14,0337629083,Class 9,C,Female,60,82%,2025-04-16,PESHAWAR
+STU1258,noor shah,n/a,17,0301 329054,11,a,Female,86%,89%,18/08/2023,Sialkot
+STU1259,OMAR BAIG,omar.baig259@gmail.com,16,0318237286,XII, B ,Male,73,83,"February 13, 2023",N/A
+STU1260,Areeba Farooq,-,14,0347473060,Class 9,C,,74,71,2023-08-20,-
+STU1261,ZAINAB BUTT,zainab.butt261@school.edu.pk,13,0315246990,Class 9,A,m,53.5,92,,
+STU1262,Iqra Hussain,iqra.hussain262@school.edu.pk,14,0313-137518,XII,B,Female,66,80,2030-01-01,FAISALABAD
+S 12,Sana Farooq,sana.farooq263@gmail.com,14,0304 019426,9,B,Female,39,87,2021-12-16,GUJRANWALA
+STU1264,Faisal Abbasi,faisal.abbasi264@school.edu.pk,17,12345,grade 12,A,f,48,72,09/12/2021,Bahawalpur
+STU1265,Sara Nawaz,sara.nawaz265@@yahoo.com,19,0336917667,grade 8,-,f,49,71,2024-05-16,Peshawar
+STU1266,  Hamza   Abbasi  ,hamza.abbasi266@gmail.com,16,0327 722850,Class 9,B,Male,45,ninety,not a date,PESHAWAR
+STU1267,  Danish   Nawaz  ,  DANISH.NAWAZ267@SCHOOL.EDU.PK  ,18,0312 210124,11,B,Male,55,88,2024-12-06,
+STU1268,sara zafar,sara.zafar268@gmail.com,13,0333783208,11,c,Male,74,88,2022-06-30,BAHAWALPUR
+STU1269,rabia chaudhry,,16,0348984960,8,C,FEMALE,110,72,2021-11-05,FAISALABAD
+STU1270,Anum Butt,anum.butt270@school.edu.pk,14,0323419449,8,C,Male,78,94,2024-12-22,QUETTA
+STU1271,Amna Malik,amna.malik271@students.edu,14,+92 312 949851,12,C,Male,88%,83%,2023-10-24, Karachi 
+STU1272,Talha Sheikh,talha.sheikh272@school.edu.pk,18,0349 226369,Class 10,C,Male,35,,"August 30, 2024",Hyderabad
+STU1273,Noor Siddiqui,noor.siddiqui273@gmail.com,0,0319697912,12,C,m,48,90,2025-01-13,lahore
+STU1274,FATIMA SIDDIQUI,fatima.siddiqui274@yahoo.com,13,0328-664420,10, A ,,-5,71,2023-07-12,Faisalabad
+STU1275,SHAHID MALIK,shahid.malik275@gmail.com,17,,11,b,,68,69,11/01/2025,rawalpindi
+STU1276,Areeba Tariq,areeba.tariq276@students.edu,?,0347164812,11,a,Female,45%,91%,not a date,Islamabad
+STU1277,HAMZA SIDDIQUI,hamza.siddiqui277@gmail.com,15,-,10,C,Female,63,75,2023-12-03,Quetta
+STU1278,Talha Ahmed,-,15,0343-345350,8,a,Male,43,63,2023-03-26,ISLAMABAD
+STU1279,  Anum   Shah  ,anum.shah279students.edu,13,0303827792,Class 12,C,m,77,68,2024/04/04, Quetta 
+STU1280,  Imran   Raza  ,-,15,0331734850,grade 8,b,Female,,86,24/08/2022,Quetta
+STU1281,Adnan Sheikh,  ADNAN.SHEIKH281@YAHOO.COM  ,14,0301826834,Class 9,B,Female,,ninety,not a date,Gujranwala
+STU1282,ANUM TARIQ,n/a,15,0323890856,Class 11,A,,57,96,2021-10-22,Hyderabad
+STU1283,Komal Siddiqui,,14,0323-837631,10,n/a,Male,55%,92,not a date,Sialkot
+STU1284,HINA RASHID,,13,0304587945,10,A,MALE,40.5,96,2022-12-04,Lahore
+STU1285,Adnan Baig,adnan.baig285@school.edu.pk,14,0308-154811,11,B,Male,98,94%,2023-03-28,Gujranwala
+STU1286,Laiba Nawaz,laiba.nawaz286@students.edu,19,0331786509,12,A,Male,87,82,2024-11-29,N/A
+STU1287,Laiba Malik,  LAIBA.MALIK287@YAHOO.COM  ,19,0314-904208,12,b,Female,n/a,91,2022-11-20,Bahawalpur
+STU1288,  Hassan   Sheikh  ,hassan.sheikh288@yahoo.com,18,0335-920701,VIII,C,MALE,79,95,31/01/2024,PESHAWAR
+STU1289,OMAR CHAUDHRY,n/a,?,+92 323 932715,11,C,Female,110,100,2025-04-22,N/A
+STU1290,Anum Qureshi,  ANUM.QURESHI290@STUDENTS.EDU  ,16,0318804774,XII,c,-,65,97,"October 29, 2022", Multan 
+STU1291,ALI SIDDIQUI,ali.siddiqui291@school.edu.pk,17,0338-680020,8,B,f,49,69,"January 15, 2024",Bahawalpur
+STU1292,FAISAL MALIK,faisal.malik292@yahoo.com,13,0332-583336,8,c,Female,51,83,2022-11-18,Multan
+STU1293,Noor Chaudhry,noor.chaudhry293@school.edu.pk,15,+92 302 090148,12,B,Female,35%,91,2022-09-13,Hyderabad
+STU1294,KOMAL MALIK,-,18,+92 323 643651,Class 8,c,Male,77,93,not a date,BAHAWALPUR
+STU1295,Imran Iqbal,imran.iqbal295@yahoo.com,17,0344-294478,grade 8,C,,61,69%,2021-12-10,lahore
+STU1296,MARYAM JAVED,maryam.javed296@school.edu.pk,19,N/A,XI,a,Male,40,91,-,faisalabad
+STU1297,USMAN RASHID,usman.rashid297@students.edu,,,8, A ,Female,999,84,2023-10-05, Faisalabad 
+STU1298,  Talha   Ahmed  ,talha.ahmed298@students.edu,14,N/A,9,B,,83,86,2023-01-05,quetta
+STU1299,Komal Malik,komal.malik299@gmail.com,17,0322 231063,Class 8,C,Male,40,71,08/02/2022,Quetta
+STU1300,Shahid Chaudhry,shahid.chaudhry300@yahoo.com,19,0348255363,9, A ,MALE,43,93,2024-10-06,Bahawalpur
+STU1301,Ahmed Zafar,ahmed.zafar301@gmail.com,13,0346 524815,8,C,Boy,86,83,2024-05-06,LAHORE
+STU1302,usman butt,usman.butt302@@students.edu,16,-,8,A,FEMALE,,99%,2024-07-20,Islamabad
+STU1303,Sana Ahmed,sana.ahmed303@yahoo.com,15.5,0337444440,8,C,Male,92,69,2024-01-30,N/A
+STU1304,Hamza Iqbal,hamza.iqbal304@gmail.com,13,0348911860,8, A ,-,46,66,2025-01-04,Multan
+STU1305,Fatima Javed,none,16,0333074990,8,B,Male,54,96 %,28/04/2022,Rawalpindi
+STU1306,  Mehwish   Qureshi  ,mehwish.qureshi306@yahoo.com,14,0304718435,grade 10,A,f,48,98,2024-03-29,faisalabad
+STU1307,Iqra Raza,iqra.raza307@@yahoo.com,19,0301909986,10,,MALE,60,77,2023-10-31,Lahore
+STU1308,Iqra Abbasi,,16,0311030834,VIII,B,FEMALE,50,98,2023-11-02,Sialkot
+STU1309,  Hamza   Javed  ,hamza.javed309@school.edu.pk,13,0336283715,12,B,Male,66,n/a,not a date,Bahawalpur
+STU1310,Noor Baig,noor.baig310@students.edu,15,0322944901,XII,A,Girl,85,68,2023-10-27,FAISALABAD
+STU1311,Iqra Abbasi,iqra.abbasi311@@school.edu.pk,16,0326065316,11, B ,Female,999,95,2023-03-06,Bahawalpur
+STU1312,ali khan,ali.khan312@@students.edu,18,0323-491575,8,B,m,66,86,2024-02-10, Faisalabad 
+STU1313,Komal Siddiqui,-,15,0341778174,grade 8,C,n/a,39,79,2024-12-07,lahore
+STU1314,Areeba Ahmed,areeba.ahmed314@yahoo.com,14,0323070650,8,b,Female,41%,62,07/11/2023,BAHAWALPUR
+STU1315,Hina Ahmed,hina.ahmed315@gmail.com,18,0316322379,12,b,-,,120,30/07/2023,hyderabad
+STU1316,Komal Tariq,komal.tariq316@school.edu.pk,18,n/a,grade 11, A ,MALE,83,63,"September 10, 2023", Lahore 
+STU1317,Maryam Chaudhry,maryam.chaudhry317@students.edu,18,-,11,B,Male,88,79%,2024-08-21,Hyderabad
+STU1318,Hamza Abbasi,hamza.abbasi318@gmail.com,13,0309303074,10,B,Female,58,82,2025-01-31,Gujranwala
+STU1319,Mehwish Zafar,mehwish.zafar319@yahoo.com,13,-,8,b,f,70,101,18/08/2022,Lahore
+STU1208,IMRAN RASHID,imran.rashid208@gmail.com,16,0344-545047,XI,n/a,Female,n/a,69,"December 20, 2024", Hyderabad 
+STU1131,Omar Baig,omar.baig131@school.edu.pk,18,0303504348,10, A ,Girl,,88,2025-01-15,Multan
+STU1307,Iqra Raza,iqra.raza307@yahoo.com,19,0301909986,10, C ,Male,,120,2023-10-31,Lahore
+STU1226,ADNAN RAZA,n/a,16,0347172213,8,a,Male,71,62%,"October 31, 2021",Quetta
+STU1139,  Faisal   Raza  ,faisal.raza139@gmail.com,13,,12, B ,Male,68,90%,2023/05/29,quetta
+STU1165,sara iqbal,sara.iqbal165@yahoo.com,18 years,0336308479,grade 11,c,Female,,87,07/11/2024, Hyderabad 
+STU1192,Zainab Siddiqui,zainab.siddiqui192@yahoo.com,14,0313-258106,IX,C,Male,50%,97,"October 05, 2023",n/a
+STU1189,Talha Zafar,talha.zafar189@@school.edu.pk,17,,9,C,Male,53,120,2023-01-09,KARACHI
+STU1037,Laiba Javed,laiba.javed37@gmail.com,14,+92 309 531783,11,B,f,98,90,2024-02-04,Karachi
+STU1220,Danish Butt,danish.butt220@gmail.com,15,0317305061,8,a,Female,87,77,2023-12-13, Quetta 
+,IMRAN RAZA,imran.raza118@gmail.com,19,0336 012766,12,N/A,FEMALE,50,95,2030-01-01, Karachi 
+STU1315,Hina Ahmed,hina.ahmed315@gmail.com,18,12345,12,B,Female,75,98,2023-07-30,hyderabad
+STU1119,Kashif Khan,-,?,0336209022,8, B ,f,45,N/A,2024-02-23,Rawalpindi
+STU1239,Anum Chaudhry,anum.chaudhry239@students.edu,14,0304337293,,C,Female,86,74,2021-09-01,Bahawalpur
+STU1218,faisal iqbal,faisal.iqbal218@yahoo.com,15,-,9,b,FEMALE,88,98%,,KARACHI
+##,  Kashif   Ahmed  ,kashif.ahmed89@students.edu,16,0348670551,11,A,m,46,62 %,2022-07-16,islamabad
+STU1189,Talha Zafar,talha.zafar189@school.edu.pk,17,0337706866,9,c,Male,80,68,09/01/2023,Sialkot
+STU1132,Sara Qureshi,sara.qureshi132@students.edu,16,,XI,A,Boy,81.5,96,2023-09-22, Faisalabad 
+STU1296,Maryam Javed,maryam.javed296@school.edu.pk,19,0332760531,11,a,Male,38,n/a,2024-10-16,HYDERABAD
+STU1226,ADNAN RAZA,adnan.raza226@yahoo.com,16,0347172213,Class 8,A,MALE,91,62,n/a,KARACHI
+STU1272,  Talha   Sheikh  ,talha.sheikh272@school.edu.pk,18,0349 226369,10,C,Male,80,87,2024-08-30,hyderabad
+STU1314,  Areeba   Ahmed  ,areeba.ahmed314@yahoo.com,14,0323070650,grade 8, B ,f,84,62,2023-11-07,Islamabad
